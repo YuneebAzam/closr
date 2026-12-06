@@ -1,0 +1,21 @@
+{"t":"2026-12-03T10:00:00.000Z","type":"fixture","note":"FIXTURE — not evaluation data. Invented call log for tests; every name, number and contact detail is made up."}
+{"t":"2026-12-03T10:00:00.000Z","type":"call","dealName":"Sam Rivera","company":"Rivera Roofing","product":"Vextria Roofing","config":"full"}
+{"t":"2026-12-03T10:00:01.000Z","type":"transcript","ch":"me","text":"Thanks for making time. What does a missed call cost you?"}
+{"t":"2026-12-03T10:00:02.000Z","type":"transcript","ch":"prospect","text":"I could just hire someone in house for that."}
+{"t":"2026-12-03T10:00:04.720Z","type":"card","id":0,"tone":"CALM","line":"FIXTURE line 1","why":"","technique":"","latencyMs":1220,"timing":{"speechEndAt":1796292003500,"asrFinalAt":1796292003700,"coachStartAt":1796292003710,"requestAt":1796292003720,"firstTokenAt":1796292004020,"firstWordShownAt":1796292004600,"lineCompleteAt":1796292004700,"guardDoneAt":1796292004705,"shownAt":1796292004720,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-03T10:00:04.500Z","type":"transcript","ch":"me","text":"A receptionist is one call at a time, nine to five."}
+{"t":"2026-12-03T10:00:05.500Z","type":"transcript","ch":"prospect","text":"We already use another company."}
+{"t":"2026-12-03T10:00:06.500Z","type":"guard-reject","issue":"states a number not in the playbook/history: 9000","line":"FIXTURE rejected line"}
+{"t":"2026-12-03T10:00:07.500Z","type":"guard-withheld","issue":"states a number not in the playbook/history: 9000"}
+{"t":"2026-12-03T10:00:08.500Z","type":"transcript","ch":"me","text":"What do they do after hours?"}
+{"t":"2026-12-03T10:00:09.500Z","type":"transcript","ch":"prospect","text":"Let me think it over and call you back."}
+{"t":"2026-12-03T10:00:12.320Z","type":"card","id":1,"tone":"CALM","line":"FIXTURE line 2","why":"","technique":"","latencyMs":1320,"timing":{"speechEndAt":1796292011000,"asrFinalAt":1796292011200,"coachStartAt":1796292011210,"requestAt":1796292011220,"firstTokenAt":1796292011520,"firstWordShownAt":1796292012200,"lineCompleteAt":1796292012300,"guardDoneAt":1796292012305,"shownAt":1796292012320,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-03T10:00:12.000Z","type":"transcript","ch":"me","text":"Of course. Is it the price or whether it works?"}
+{"t":"2026-12-03T10:00:13.000Z","type":"transcript","ch":"prospect","text":"That is my partner's call, not mine."}
+{"t":"2026-12-03T10:00:15.920Z","type":"card","id":2,"tone":"CALM","line":"FIXTURE line 3","why":"","technique":"","latencyMs":1420,"timing":{"speechEndAt":1796292014500,"asrFinalAt":1796292014700,"coachStartAt":1796292014710,"requestAt":1796292014720,"firstTokenAt":1796292015020,"firstWordShownAt":1796292015800,"lineCompleteAt":1796292015900,"guardDoneAt":1796292015905,"shownAt":1796292015920,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-03T10:00:15.500Z","type":"transcript","ch":"me","text":"Can we get your partner on a short call?"}
+{"t":"2026-12-03T10:00:16.500Z","type":"transcript","ch":"prospect","text":"Am I locked into a contract?"}
+{"t":"2026-12-03T10:00:19.520Z","type":"card","id":3,"tone":"CALM","line":"FIXTURE line 4","why":"","technique":"","latencyMs":1520,"timing":{"speechEndAt":1796292018000,"asrFinalAt":1796292018200,"coachStartAt":1796292018210,"requestAt":1796292018220,"firstTokenAt":1796292018520,"firstWordShownAt":1796292019400,"lineCompleteAt":1796292019500,"guardDoneAt":1796292019505,"shownAt":1796292019520,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-03T10:00:19.000Z","type":"transcript","ch":"me","text":"No, it is month to month."}
+{"t":"2026-12-03T10:00:20.000Z","type":"transcript","ch":"prospect","text":"Okay. How soon could we start?"}
+{"t":"2026-12-03T10:00:23.120Z","type":"card","id":4,"tone":"CALM","line":"FIXTURE line 5","why":"","technique":"","latencyMs":1620,"timing":{"speechEndAt":1796292021500,"asrFinalAt":1796292021700,"coachStartAt":1796292021710,"requestAt":1796292021720,"firstTokenAt":1796292022020,"firstWordShownAt":1796292023000,"lineCompleteAt":1796292023100,"guardDoneAt":1796292023105,"shownAt":1796292023120,"retried":false,"heldMs":0,"config":"full"}}

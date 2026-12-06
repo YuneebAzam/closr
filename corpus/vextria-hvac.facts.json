@@ -1,0 +1,250 @@
+{
+  "product": "vextria-hvac",
+  "facts": [
+    {
+      "id": "vextria-hvac.stat.1",
+      "kind": "stat",
+      "claim": "~27% of inbound calls to home-services go unanswered; up to 62% when busy.",
+      "value": 27,
+      "unit": "percent",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "- ~27% of inbound calls to home-services go unanswered; up to 62% when busy."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.2",
+      "kind": "stat",
+      "claim": "67% who can't reach you immediately call a competitor; 85% who hit voicemail never call back.",
+      "value": 67,
+      "unit": "percent",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "- 67% who can't reach you immediately call a competitor; 85% who hit voicemail never call back."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.3",
+      "kind": "stat",
+      "claim": "78% of customers buy from the FIRST business to respond.",
+      "value": 78,
+      "unit": "percent",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "- 78% of customers buy from the FIRST business to respond."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.4",
+      "kind": "stat",
+      "claim": "Avg job at stake: HVAC replacement $7k-20k · roof replacement $9k-18k.",
+      "value": 7000,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "- Avg job at stake: HVAC replacement $7k-20k · roof replacement $9k-18k."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-hvac.price.1",
+      "kind": "price",
+      "claim": "Missed-call math to run live: calls/mo × ~27% missed × real-job % × avg ticket.",
+      "value": 27,
+      "unit": "percent",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "- Missed-call math to run live: `calls/mo × ~27% missed × real-job % × avg ticket`."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.price.2",
+      "kind": "price",
+      "claim": "Example: 100 calls/mo → 27 missed → even 2 real jobs at $9k = ~$18k/mo walking out.",
+      "value": 9000,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Verified numbers (use THEIR figures when you can — loss aversion)",
+        "quote": "Example: 100 calls/mo → 27 missed → even 2 real jobs at $9k = ~$18k/mo walking out."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.discount.1",
+      "kind": "discount",
+      "claim": "Setup (one-time): $4,000. Floor $3,500 — and only drop there in TRADE (a testimonial, referrals, or a faster commitment), never a plain discount.",
+      "value": 4000,
+      "unit": "USD",
+      "period": "one-time",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Pricing (LAUNCH — locked)",
+        "quote": "- **Setup (one-time): $4,000.** Floor **$3,500** — and only drop there in TRADE (a testimonial, referrals, or a faster commitment),"
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.price.3",
+      "kind": "price",
+      "claim": "Monthly retainer: $799/mo (Pro). Flat + fair-use cap.",
+      "value": 799,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Pricing (LAUNCH — locked)",
+        "quote": "Monthly retainer: **$799/mo (Pro).** Flat + fair-use cap."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.price.4",
+      "kind": "price",
+      "claim": "Anchor high first: a human receptionist is $2,500-4,000/mo, one call at a time, 9-5 only.",
+      "value": 2500,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Pricing (LAUNCH — locked)",
+        "quote": "- Anchor high first: a human receptionist is $2,500-4,000/mo, one call at a time, 9-5 only."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.5",
+      "kind": "stat",
+      "claim": "How many calls a day, roughly? ~27% go unanswered when you're busy.",
+      "value": 27,
+      "unit": "percent",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "How many calls a day, roughly? ~27% go unanswered when you're busy."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.6",
+      "kind": "stat",
+      "claim": "A ballpark plus a booked inspection beats voicemail and a 3-day wait every time.\"",
+      "value": 3,
+      "unit": "count",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "A ballpark plus a booked inspection beats voicemail and a 3-day wait every time.\""
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.stat.7",
+      "kind": "stat",
+      "claim": "A receptionist is $3-4k/month, one call at a time, no nights or weekends.",
+      "value": 3,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "A receptionist is $3-4k/month, one call at a time, no nights or weekends."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-hvac.stat.8",
+      "kind": "stat",
+      "claim": "\"I've seen it for $300 / on Fiverr for $50.\" → \"Those are two different things.",
+      "value": 300,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "- **\"I've seen it for $300 / on Fiverr for $50.\"** → \"Those are two different things."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-hvac.stat.9",
+      "kind": "stat",
+      "claim": "A $50 gig or a $300 self-serve tool is something YOU configure, babysit, and fix, and it doesn't quote.",
+      "value": 50,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "A $50 gig or a $300 self-serve tool is something YOU configure, babysit, and fix, and it doesn't quote."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-hvac.stat.10",
+      "kind": "stat",
+      "claim": "\"ServiceTitan already has AI.\" → \"It does, if you're on ServiceTitan, running $10M+, with a team to configure it.",
+      "value": 10000000,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Common objections and the honest answers",
+        "quote": "- **\"ServiceTitan already has AI.\"** → \"It does, if you're on ServiceTitan, running $10M+, with a team to configure it."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-hvac.guarantee.1",
+      "kind": "guarantee",
+      "claim": "Risk reversal stands in for testimonials until the first client lands: month-to-month, 30-day money-back.",
+      "value": 30,
+      "unit": "days",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "Proof points (be honest — early-stage)",
+        "quote": "- Risk reversal stands in for testimonials until the first client lands: month-to-month, 30-day money-back."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.guarantee.2",
+      "kind": "guarantee",
+      "claim": "Assumptive: \"Want me to get you live this week?\" Close with risk reversal: \"Live in days, month-to-month, 30-day money-back.",
+      "value": 30,
+      "unit": "days",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "The close being pushed on this call",
+        "quote": "Assumptive: \"Want me to get you live this week?\" Close with risk reversal: **\"Live in days, month-to-month, 30-day money-back."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-hvac.price.5",
+      "kind": "price",
+      "claim": "The risk's on me, not you.\" Setup $4,000 (floor $3,500 in trade) + $799/mo.",
+      "value": 4000,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-hvac.md",
+        "section": "The close being pushed on this call",
+        "quote": "The risk's on me, not you.\"** Setup $4,000 (floor $3,500 in trade) + $799/mo."
+      },
+      "verified": false
+    }
+  ]
+}

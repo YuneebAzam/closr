@@ -1,0 +1,31 @@
+{
+  "id": "hvac-trust-and-fear",
+  "product": "products/vextria-hvac.md",
+  "description": "Trust objections, the second of them a fear in disguise (demo-script.md beats 2, 3 and 6).",
+  "turns": [
+    {
+      "ch": "me",
+      "text": "What worries you most about handing your phones to software?"
+    },
+    {
+      "ch": "prospect",
+      "text": "My customers are mostly older folks. They're gonna hate talking to a robot."
+    },
+    {
+      "ch": "me",
+      "text": "That is a common worry. What else?"
+    },
+    {
+      "ch": "prospect",
+      "text": "And what happens when it quotes somebody wrong and I lose that job? That's my name on the truck, not yours."
+    },
+    {
+      "ch": "me",
+      "text": "What would make you comfortable?"
+    },
+    {
+      "ch": "prospect",
+      "text": "I've been burned before. Paid an agency six months and got nothing out of it."
+    }
+  ]
+}

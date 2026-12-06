@@ -1,0 +1,143 @@
+{
+  "product": "vextria-roofing",
+  "facts": [
+    {
+      "id": "vextria-roofing.guarantee.1",
+      "kind": "guarantee",
+      "claim": "Same deal shape as HVAC — one decision maker, sub-$5k, month-to-month, 30-day guarantee — but this is a materially different sale, because of insurance. Do not run the HVAC pitch here.",
+      "value": 5000,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "PRODUCT KNOWLEDGE — what is being sold on this call",
+        "quote": "Same deal shape as HVAC — one decision maker, sub-$5k, month-to-month, 30-day guarantee — but **this is a materially different"
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.stat.1",
+      "kind": "stat",
+      "claim": "| Ticket | ~$6,800 | $5,600-14,200 |",
+      "value": 6800,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Why roofing is not HVAC",
+        "quote": "| Ticket | ~$6,800 | **$5,600-14,200** |"
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-roofing.stat.2",
+      "kind": "stat",
+      "claim": "SPEAK-ONLY BENCHMARKS (never put these in writing, on a deck, or in an ad — they come from vendor blogs, not primary sources; and HIS number always beats them): ~27% of inbound home-services calls go unanswered, up to 62% when busy · 67% who can't reach you immediately call a competitor · 85% who hit voicemail never call back · 78% buy from the FIRST business to respond.",
+      "value": 27,
+      "unit": "percent",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Verified numbers — use HIS figures whenever you have them",
+        "quote": "- SPEAK-ONLY BENCHMARKS (never put these in writing, on a deck, or in an ad — they come from vendor"
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.price.1",
+      "kind": "price",
+      "claim": "Missed-call maths to run live: calls/mo × ~27% missed × real-job % × avg ticket.",
+      "value": 27,
+      "unit": "percent",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Verified numbers — use HIS figures whenever you have them",
+        "quote": "- Missed-call maths to run live: calls/mo × ~27% missed × real-job % × avg ticket."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.price.2",
+      "kind": "price",
+      "claim": "Example: 100 calls/mo → 27 missed → even 2 real jobs at $9k = ~$18k/mo walking out.",
+      "value": 9000,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Verified numbers — use HIS figures whenever you have them",
+        "quote": "Example: 100 calls/mo → 27 missed → even 2 real jobs at $9k = ~$18k/mo walking out."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.stat.3",
+      "kind": "stat",
+      "claim": "Roofing replacement ticket: $5,600-14,200; captured storm claims carry meaningful supplement value on top of the job",
+      "value": 5600,
+      "unit": "USD",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Verified numbers — use HIS figures whenever you have them",
+        "quote": "- Roofing replacement ticket: **$5,600-14,200**; captured storm claims carry meaningful supplement value on top of the job"
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "vextria-roofing.price.3",
+      "kind": "price",
+      "claim": "A human receptionist runs $2,500-4,000/mo, one call at a time, 9-5 only",
+      "value": 2500,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Verified numbers — use HIS figures whenever you have them",
+        "quote": "- A human receptionist runs **$2,500-4,000/mo**, one call at a time, 9-5 only"
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.price.4",
+      "kind": "price",
+      "claim": "Monthly $799. Month-to-month, cancel anytime.",
+      "value": 799,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Pricing",
+        "quote": "Monthly $799.** Month-to-month, cancel anytime."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.price.5",
+      "kind": "price",
+      "claim": "Ring Savvy, Veraa and ServiceLocal are $199-297/mo self-serve tools; done-for-you agencies start around $10k. > \"Those answer the phone.",
+      "value": 199,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "Objections and the honest answers",
+        "quote": "Ring Savvy, Veraa and ServiceLocal are $199-297/mo self-serve tools; done-for-you agencies start around $10k. > \"Those answer the phone."
+      },
+      "verified": false
+    },
+    {
+      "id": "vextria-roofing.stat.4",
+      "kind": "stat",
+      "claim": "Offering to start the 30 days from his next significant weather event costs nothing and removes his single fairest objection.",
+      "value": 30,
+      "unit": "count",
+      "source": {
+        "file": "products/vextria-roofing.md",
+        "section": "The guarantee",
+        "quote": "Offering to **start the 30 days from his next significant weather event** costs nothing and removes his single fairest objection."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    }
+  ]
+}

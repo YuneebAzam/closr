@@ -1,0 +1,14 @@
+{
+  "name": "closer-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build:client": "cd client && npm install && npm run build",
+    "test": "node tests/run.js",
+    "check": "node --check server.js && node --check call-rules.js && node --check latency-config.js && node --check moments.js && node --check text.js && node --check guard.js && node --check retrieval.js && node --check audio-capture.js && node tests/run.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

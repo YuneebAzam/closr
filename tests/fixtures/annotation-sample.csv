@@ -1,0 +1,22 @@
+# FIXTURE — not evaluation data. Invented lines and invented labels, used only to test scripts/eval-moments.js. Never report numbers from this file.
+turn_id,source,call_id,turn_index,context_prev,text,annotator_1,annotator_2,gold,notes
+fx01,fixture,fixture-a,1,What would it cost you to cover the phones yourself?,I could just hire someone in house for that.,DIY,DIY,,FIXTURE — not evaluation data
+fx02,fixture,fixture-a,3,It is month to month.,Am I locked into a contract?,CONTRACT,CONTRACT,,
+fx03,fixture,fixture-a,5,Who covers your after-hours calls today?,We already use another company.,COMPETITOR,COMPETITOR,,
+fx04,fixture,fixture-a,7,Setup is one time and then a monthly fee.,How much is it per month?,PRICE,PRICE,,
+fx05,fixture,fixture-a,9,It answers like a person would.,What if it messes up and my name is on it?,TRUST,TRUST,,
+fx06,fixture,fixture-b,1,Want me to walk you through setup?,How soon could we start?,BUYING,BUYING,,
+fx07,fixture,fixture-b,3,Shall we book the install?,Let me think it over and call you back.,STALL,STALL,,
+fx08,fixture,fixture-b,5,How does that sound?,I'm worried it won't fit how we work.,OBJECTION,OBJECTION,,
+fx09,fixture,fixture-b,7,How many calls do you miss?,"Honestly it varies, maybe a few a week.",VAGUE,VAGUE,,
+fx10,fixture,fixture-b,9,Are you the one who signs off?,"That is my partner's call, not mine.",NO_AUTHORITY,NO_AUTHORITY,,classifier misses this one
+fx11,fixture,fixture-c,1,How big is the team?,We have about twelve people on the team.,NONE,NONE,,
+fx12,fixture,fixture-c,3,Tell me about the shop.,"We are a small shop, me and two techs.",NONE,NONE,,
+fx13,fixture,fixture-c,5,Can I explain how it works?,"Okay, go on.",NONE,NONE,,
+fx14,fixture,fixture-c,7,I can put the details together.,Send me the details.,STALL,BUYING,STALL,annotators disagree; gold settled by discussion
+fx15,fixture,fixture-c,9,The monthly fee is seven ninety-nine.,That is more than we budgeted.,PRICE,PRICE,,
+fx16,fixture,fixture-d,1,Does that fit how you work?,Not sure that works for us.,OBJECTION,STALL,,annotators disagree; no gold yet
+fx17,fixture,fixture-d,3,What is your busiest month?,"I don't know, hard to say.",VAGUE,NONE,VAGUE,annotators disagree; gold settled by discussion
+fx18,fixture,fixture-d,5,Is the volume steady?,It depends on the season.,VAGUE,VAGUE,,
+fx19,fixture,fixture-d,7,Anything holding you back?,Can you do it cheaper?,PRICE,,,second annotator has not labelled this row yet
+fx20,fixture,fixture-d,9,Ready to go ahead?,"Sounds good, let's do it.",BUYING,BUYING,,

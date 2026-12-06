@@ -1,0 +1,31 @@
+{
+  "id": "callcenter-contract-and-start",
+  "product": "products/call-center-studio.md",
+  "description": "Contract fear, then buying signals, against the call-centre product.",
+  "turns": [
+    {
+      "ch": "me",
+      "text": "Thanks for joining. How many seats are you running today?"
+    },
+    {
+      "ch": "prospect",
+      "text": "About twenty seats right now, and we are growing."
+    },
+    {
+      "ch": "me",
+      "text": "Pricing starts under twenty dollars a seat, pay as you go."
+    },
+    {
+      "ch": "prospect",
+      "text": "Is there a contract? I do not want to be locked in for a year like the last vendor."
+    },
+    {
+      "ch": "me",
+      "text": "No long-term contract. Anything else on your mind?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Okay, that is not bad. What would we need to do to get started, and how fast could we be live?"
+    }
+  ]
+}

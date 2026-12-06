@@ -1,0 +1,19 @@
+{"t":"2026-12-02T10:00:00.000Z","type":"fixture","note":"FIXTURE — not evaluation data. Invented call log for tests; every name, number and contact detail is made up."}
+{"t":"2026-12-02T10:00:00.000Z","type":"call","dealName":"Jane Doe","company":"Acme Heating","product":"Vextria HVAC","config":"full"}
+{"t":"2026-12-02T10:00:01.000Z","type":"transcript","ch":"me","text":"Hi Jane, this is Sam. How many calls do you miss in a week?"}
+{"t":"2026-12-02T10:00:02.000Z","type":"transcript","ch":"prospect","text":"Honestly it varies,"}
+{"t":"2026-12-02T10:00:03.000Z","type":"transcript","ch":"prospect","text":"maybe a few a week."}
+{"t":"2026-12-02T10:00:05.220Z","type":"card","id":0,"tone":"CALM","line":"FIXTURE line 1","why":"","technique":"","latencyMs":720,"timing":{"speechEndAt":1796205604500,"asrFinalAt":1796205604700,"coachStartAt":1796205604710,"requestAt":1796205604720,"firstTokenAt":1796205605020,"firstWordShownAt":1796205605100,"lineCompleteAt":1796205605200,"guardDoneAt":1796205605205,"shownAt":1796205605220,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-02T10:00:05.500Z","type":"transcript","ch":"me","text":"Setup is four thousand one time, then seven ninety-nine a month."}
+{"t":"2026-12-02T10:00:06.500Z","type":"transcript","ch":"prospect","text":"That is more than we budgeted."}
+{"t":"2026-12-02T10:00:08.820Z","type":"card","id":1,"tone":"CALM","line":"FIXTURE line 2","why":"","technique":"","latencyMs":820,"timing":{"speechEndAt":1796205608000,"asrFinalAt":1796205608200,"coachStartAt":1796205608210,"requestAt":1796205608220,"firstTokenAt":1796205608520,"firstWordShownAt":1796205608700,"lineCompleteAt":1796205608800,"guardDoneAt":1796205608805,"shownAt":1796205608820,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-02T10:00:09.000Z","type":"transcript","ch":"me","text":"Compared to what a receptionist costs?"}
+{"t":"2026-12-02T10:00:10.000Z","type":"transcript","ch":"prospect","text":"Send me the details at jane.doe@example.com or call me on (555) 010-0199."}
+{"t":"2026-12-02T10:00:11.000Z","type":"guard-reject","issue":"states a number not in the playbook/history: 9000","line":"FIXTURE rejected line"}
+{"t":"2026-12-02T10:00:13.420Z","type":"card","id":2,"tone":"CALM","line":"FIXTURE line 3","why":"","technique":"","latencyMs":920,"timing":{"speechEndAt":1796205612500,"asrFinalAt":1796205612700,"coachStartAt":1796205612710,"requestAt":1796205612720,"firstTokenAt":1796205613020,"firstWordShownAt":1796205613300,"lineCompleteAt":1796205613400,"guardDoneAt":1796205614100,"shownAt":1796205613420,"retried":true,"heldMs":0,"config":"full"}}
+{"t":"2026-12-02T10:00:13.500Z","type":"transcript","ch":"me","text":"I will send that over today."}
+{"t":"2026-12-02T10:00:14.500Z","type":"transcript","ch":"prospect","text":"No problem, sounds great."}
+{"t":"2026-12-02T10:00:17.020Z","type":"card","id":3,"tone":"CALM","line":"FIXTURE line 4","why":"","technique":"","latencyMs":1020,"timing":{"speechEndAt":1796205616000,"asrFinalAt":1796205616200,"coachStartAt":1796205616210,"requestAt":1796205616220,"firstTokenAt":1796205616520,"firstWordShownAt":1796205616900,"lineCompleteAt":1796205617000,"guardDoneAt":1796205617005,"shownAt":1796205617020,"retried":false,"heldMs":0,"config":"full"}}
+{"t":"2026-12-02T10:00:17.000Z","type":"transcript","ch":"me","text":"Anything else on your mind?"}
+{"t":"2026-12-02T10:00:18.000Z","type":"transcript","ch":"prospect","text":"Jane Doe here from Acme Heating: what does onboarding look like?"}
+{"t":"2026-12-02T10:00:20.620Z","type":"card","id":4,"tone":"CALM","line":"FIXTURE line 5","why":"","technique":"","latencyMs":1120,"timing":{"speechEndAt":1796205619500,"asrFinalAt":1796205619700,"coachStartAt":1796205619710,"requestAt":1796205619720,"firstTokenAt":1796205620020,"firstWordShownAt":1796205620500,"lineCompleteAt":1796205620600,"guardDoneAt":1796205620605,"shownAt":1796205620620,"retried":false,"heldMs":0,"config":"full"}}

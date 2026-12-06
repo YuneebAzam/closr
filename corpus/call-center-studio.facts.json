@@ -1,0 +1,103 @@
+{
+  "product": "call-center-studio",
+  "facts": [
+    {
+      "id": "call-center-studio.stat.1",
+      "kind": "stat",
+      "claim": "Three plans — Voice Only, Multi-Channel, and Chat-Only — starting at $19.99/seat, scaling with usage.",
+      "value": 19.99,
+      "unit": "USD",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "The offer",
+        "quote": "Three plans — **Voice Only**, **Multi-Channel**, and **Chat-Only** — starting at **$19.99/seat**, scaling with usage."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "call-center-studio.price.1",
+      "kind": "price",
+      "claim": "Legacy CCaaS vendors (Five9 ~$100+/seat/mo, RingCentral ~$50+/seat/mo, Talkdesk similar) charge per-seat whether those seats are busy or not, and lock the buyer into an annual contract signed by someone who may not even be in the room anymore.",
+      "value": 100,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Core pain it solves (make them FEEL this)",
+        "quote": "- Legacy CCaaS vendors (Five9 ~$100+/seat/mo, RingCentral ~$50+/seat/mo, Talkdesk similar) charge per-seat whether those seats are busy or not, and"
+      },
+      "verified": false
+    },
+    {
+      "id": "call-center-studio.stat.2",
+      "kind": "stat",
+      "claim": "Call Center Studio starts at $19.99/seat, pay-as-you-go, no setup/training/maintenance fees.",
+      "value": 19.99,
+      "unit": "USD",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Verified numbers (use THEIR figures when you can)",
+        "quote": "- Call Center Studio starts at **$19.99/seat**, pay-as-you-go, no setup/training/maintenance fees."
+      },
+      "verified": false,
+      "note": "No billing period in the sentence, so this is filed as a stat. If it is a price, set kind to price and add the period."
+    },
+    {
+      "id": "call-center-studio.price.2",
+      "kind": "price",
+      "claim": "Named competitors run materially higher: Five9 from ~$100/seat/mo, RingCentral Contact Center from ~$50/seat/mo — both typically on annual contracts.",
+      "value": 100,
+      "unit": "USD",
+      "period": "month",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Verified numbers (use THEIR figures when you can)",
+        "quote": "- Named competitors run materially higher: Five9 from ~$100/seat/mo, RingCentral Contact Center from ~$50/seat/mo — both typically on annual contracts."
+      },
+      "verified": false
+    },
+    {
+      "id": "call-center-studio.price.3",
+      "kind": "price",
+      "claim": "4.8/5 on G2 across 83 reviews, two-thirds from mid-market companies — named for ease of setup and administration and an intuitive interface even for non-technical teams.",
+      "value": 4.8,
+      "unit": "USD",
+      "period": "one-time",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Verified numbers (use THEIR figures when you can)",
+        "quote": "- 4.8/5 on G2 across 83 reviews, two-thirds from mid-market companies — named for ease of setup and administration and"
+      },
+      "verified": false
+    },
+    {
+      "id": "call-center-studio.price.4",
+      "kind": "price",
+      "claim": "Voice Only / Multi-Channel / Chat-Only, starting at $19.99/seat, pay-as-you-go — scales with actual usage, not a fixed annual seat commitment.",
+      "value": 19.99,
+      "unit": "USD",
+      "period": "year",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Pricing",
+        "quote": "- **Voice Only / Multi-Channel / Chat-Only**, starting at **$19.99/seat**, pay-as-you-go — scales with actual usage, not a fixed annual"
+      },
+      "verified": false
+    },
+    {
+      "id": "call-center-studio.price.5",
+      "kind": "price",
+      "claim": "Anchor against what they're paying NOW (their own number from discovery), not a generic competitor price — the gap between \"$X/seat today, locked in a year\" and \"pay-as-you-go starting under $20/seat\" is the whole pitch.",
+      "value": 20,
+      "unit": "USD",
+      "period": "year",
+      "source": {
+        "file": "products/call-center-studio.md",
+        "section": "Pricing",
+        "quote": "- Anchor against what they're paying NOW (their own number from discovery), not a generic competitor price — the gap"
+      },
+      "verified": false
+    }
+  ]
+}

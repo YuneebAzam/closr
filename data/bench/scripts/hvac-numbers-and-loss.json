@@ -1,0 +1,31 @@
+{
+  "id": "hvac-numbers-and-loss",
+  "product": "products/vextria-hvac.md",
+  "description": "Context numbers first, so the coach can work out the missed-call loss (Part 1 of test-call-script.md).",
+  "turns": [
+    {
+      "ch": "me",
+      "text": "Thanks for making the time. Tell me a bit about the shop."
+    },
+    {
+      "ch": "prospect",
+      "text": "Yeah, we're a small shop. Me and two techs, mostly AC replacement around the valley."
+    },
+    {
+      "ch": "me",
+      "text": "How many calls would you say come in during a normal week?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Probably forty, forty-five calls a week. More in the summer."
+    },
+    {
+      "ch": "me",
+      "text": "And what is an average job worth to you?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Average job is about nine grand, give or take."
+    }
+  ]
+}

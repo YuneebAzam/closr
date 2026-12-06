@@ -1,0 +1,31 @@
+{
+  "id": "hvac-price-objection",
+  "product": "products/vextria-hvac.md",
+  "description": "The price question and the sticker-shock reply (Part 2 of test-call-script.md, beat 4 of demo-script.md).",
+  "turns": [
+    {
+      "ch": "me",
+      "text": "So the missed calls are costing you real jobs. Does that match what you see?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Alright. So how much is this even gonna run me?"
+    },
+    {
+      "ch": "me",
+      "text": "Setup is four thousand one time, then seven ninety-nine a month."
+    },
+    {
+      "ch": "prospect",
+      "text": "Four grand? That's a lot right now."
+    },
+    {
+      "ch": "me",
+      "text": "Fair. A lot compared to what?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Honestly, it sounds expensive for something that answers my phone."
+    }
+  ]
+}

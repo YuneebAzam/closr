@@ -1,0 +1,31 @@
+{
+  "id": "roofing-competitor-and-stall",
+  "product": "products/vextria-roofing.md",
+  "description": "A cheaper competitor and then a stall, against the roofing product (test-call-script.md part 4).",
+  "turns": [
+    {
+      "ch": "me",
+      "text": "What are you using for the phones at the moment?"
+    },
+    {
+      "ch": "prospect",
+      "text": "Honestly we already have an answering service, so I do not see why I would pay more."
+    },
+    {
+      "ch": "me",
+      "text": "What does it do when a storm hits and the calls stack up?"
+    },
+    {
+      "ch": "prospect",
+      "text": "My buddy said he saw something like this for around three hundred a month. Why is yours so much more?"
+    },
+    {
+      "ch": "me",
+      "text": "Those are two different things. Can I ask what you would want from it?"
+    },
+    {
+      "ch": "prospect",
+      "text": "I don't know, man. Let me think about it. Maybe run it by my brother."
+    }
+  ]
+}

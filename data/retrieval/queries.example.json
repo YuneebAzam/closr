@@ -1,0 +1,26 @@
+[
+  {
+    "example": true,
+    "note": "EXAMPLE ONLY, not evaluation data. Copy this file to queries.json, write your own queries, and fill relevant with ids from: node scripts/eval-retrieval.js --dump-chunks <product>",
+    "id": "example-1",
+    "product": "vextria-hvac",
+    "query": "PROSPECT: what if it doesn't work, do I get my money back?",
+    "relevant": []
+  },
+  {
+    "example": true,
+    "note": "EXAMPLE ONLY. A relevant id is either a passage (<document name>#<n>) or a verified fact (fact:<fact id>).",
+    "id": "example-2",
+    "product": "vextria-hvac",
+    "query": "PROSPECT: how much is the monthly fee?",
+    "relevant": []
+  },
+  {
+    "example": true,
+    "note": "EXAMPLE ONLY. Real queries come from real or simulated calls, labelled by two people.",
+    "id": "example-3",
+    "product": "vextria-roofing",
+    "query": "PROSPECT: how fast can you get us live?",
+    "relevant": []
+  }
+]

@@ -1,0 +1,15 @@
+.env
+.env.*
+node_modules/
+calls/
+!/tests/fixtures/calls/
+# evaluation data stays on the team's private drive (docs/fyp1/EVALUATION-GUIDE.md); only the bench
+# scripts and the example retrieval queries are committed
+data/annotation/
+data/retrieval/queries.json
+results/
+*.log
+/public/
+public_legacy/
+client/dist/
+!.env.example
