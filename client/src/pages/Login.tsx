@@ -26,8 +26,6 @@ export default function Login() {
     <div className="grid min-h-[100dvh] place-items-center bg-background px-6">
       <div className="w-full max-w-[400px] rounded-2xl border border-border bg-card p-7 shadow-sm">
         <div className="mb-6 flex items-center gap-2.5">
-          <img src="/brand/mark-blue.png" alt="" className="h-6 w-6 dark:hidden" />
-          <img src="/brand/mark-white.png" alt="" className="hidden h-6 w-6 dark:block" />
           <span className="text-xl font-semibold tracking-tight">Closr</span>
         </div>
         <h1 className="text-lg font-bold tracking-tight">Sign in</h1>

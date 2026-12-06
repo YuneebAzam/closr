@@ -43,8 +43,6 @@ function SidebarContent({ email, onNavigate }: { email: string; onNavigate?: () 
   return (
     <>
       <div className="flex items-center gap-2.5 px-5 py-4">
-        <img src="/brand/mark-blue.png" alt="" className="h-5 w-5 dark:hidden" />
-        <img src="/brand/mark-white.png" alt="" className="hidden h-5 w-5 dark:block" />
         <span className="text-[15px] font-semibold tracking-tight">Closr</span>
       </div>
 
